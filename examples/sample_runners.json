@@ -1,0 +1,134 @@
+[
+  {
+    "runner_id": "sparse_001",
+    "basic_info": {
+      "name": "Amit Kumar",
+      "age": 32,
+      "gender": "Male",
+      "city": "Bangalore",
+      "club_name": "Bangalore Running Club",
+      "club_join_date": "2024-03",
+      "self_reported_running_since": "2024"
+    },
+    "race_results": [
+      {
+        "event_name": "Cubbon Park 5K",
+        "date": "2024-05-12",
+        "distance": "5K",
+        "finish_time": "00:28:45",
+        "source": "self_reported"
+      },
+      {
+        "event_name": "Indiranagar 10K",
+        "date": "2024-08-20",
+        "distance": "10K",
+        "finish_time": "01:05:30",
+        "source": "timing_vendor"
+      }
+    ],
+    "external_data": {
+      "strava_connected": false
+    },
+    "self_reported": {
+      "goals": "Complete a half marathon in 2025",
+      "coaching_status": "self-trained"
+    }
+  },
+  {
+    "runner_id": "moderate_002",
+    "basic_info": {
+      "name": "Priya Sharma",
+      "age": 38,
+      "gender": "Female",
+      "city": "Mumbai",
+      "club_name": "Mumbai Road Runners",
+      "club_join_date": "2022-11",
+      "self_reported_running_since": "2022"
+    },
+    "race_results": [
+      {
+        "event_name": "IDBI Half Marathon Mumbai",
+        "date": "2023-02-19",
+        "distance": "Half Marathon",
+        "finish_time": "02:15:23",
+        "overall_rank": 412,
+        "total_participants": 2800,
+        "source": "timing_vendor"
+      },
+      {
+        "event_name": "Worli Sea Link 10K",
+        "date": "2023-06-04",
+        "distance": "10K",
+        "finish_time": "00:58:42",
+        "source": "timing_vendor"
+      },
+      {
+        "event_name": "Club Time Trial - Half Marathon",
+        "date": "2023-09-15",
+        "distance": "Half Marathon",
+        "finish_time": "02:08:15",
+        "source": "club_record",
+        "notes": "Club organized time trial"
+      }
+    ],
+    "external_data": {
+      "strava_connected": true,
+      "monthly_volume_km": 85,
+      "recent_activity_types": ["Run", "Long Run", "Easy Run"]
+    },
+    "self_reported": {
+      "favorite_distance": "Half Marathon",
+      "goals": "Break 2 hours at half marathon",
+      "coaching_status": "group_training"
+    }
+  },
+  {
+    "runner_id": "rich_003",
+    "basic_info": {
+      "name": "Rajesh Menon",
+      "age": 45,
+      "gender": "Male",
+      "city": "Delhi",
+      "club_name": "Delhi Runners",
+      "club_join_date": "2019-08",
+      "self_reported_running_since": "2018"
+    },
+    "race_results": [
+      {
+        "event_name": "Airtel Delhi Half Marathon",
+        "date": "2020-11-29",
+        "distance": "Half Marathon",
+        "finish_time": "01:58:32",
+        "overall_rank": 145,
+        "total_participants": 5200,
+        "source": "timing_vendor"
+      },
+      {
+        "event_name": "Tata Mumbai Marathon",
+        "date": "2022-01-16",
+        "distance": "Full Marathon",
+        "finish_time": "04:12:30",
+        "source": "timing_vendor",
+        "notes": "First marathon"
+      },
+      {
+        "event_name": "Sattal Trail Run 25K",
+        "date": "2024-06-15",
+        "distance": "Trail",
+        "finish_time": "03:12:45",
+        "source": "timing_vendor",
+        "notes": "First trail race"
+      }
+    ],
+    "external_data": {
+      "strava_connected": true,
+      "monthly_volume_km": 180,
+      "recent_activity_types": ["Run", "Long Run", "Tempo Run", "Trail Run"]
+    },
+    "self_reported": {
+      "favorite_distance": "Half Marathon",
+      "goals": "Explore more trail races",
+      "coaching_status": "coached"
+    }
+  }
+]
