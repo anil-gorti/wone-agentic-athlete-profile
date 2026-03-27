@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "wone-agentic-athlete-profile"
+name = "agentic-athlete-profile"
 version = "0.1.0"
-description = "Three-agent LLM pipeline for generating runner profiles"
+description = "Three-agent LLM pipeline for generating athlete profiles"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -22,10 +22,10 @@ dev = [
 ]
 
 [project.scripts]
-wone-pipeline = "wone_pipeline.cli:cli"
+athlete-pipeline = "athlete_pipeline.cli:cli"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/wone_pipeline"]
+packages = ["src/athlete_pipeline"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
